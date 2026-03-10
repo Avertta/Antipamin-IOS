@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- 
+		FamilyControls entitlement — required for Screen Time API access.
+		
+		HOW TO ENABLE:
+		1. Go to https://developer.apple.com/contact/request/family-controls-distribution
+		2. Request the "Family Controls" entitlement for your App ID
+		3. Once approved, add "Family Controls" capability in:
+		   Xcode → Target → Signing & Capabilities → + Capability → Family Controls
+		4. The entitlement below will be added automatically by Xcode.
+		   Uncomment it only after the entitlement is approved.
+		
+		Until then, ScreenTimeService.swift will use mock/demo data gracefully.
+	-->
+	<!-- 
+	<key>com.apple.developer.family-controls</key>
+	<true/>
+	-->
+	
+	<!-- Standard iOS entitlements -->
+	<key>com.apple.security.application-groups</key>
+	<array>
+		<!-- Add your App Group identifier here if using shared containers -->
+		<!-- <string>group.com.yourcompany.phoneshame</string> -->
+	</array>
+	
+	<!-- StoreKit (for Supporter IAP) -->
+	<!-- No special entitlement needed — StoreKit 2 works with standard signing -->
+</dict>
+</plist>
